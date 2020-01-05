@@ -13,7 +13,8 @@ For example here is work done on accessing a filemaker database from Wolfram:
 https://community.wolfram.com/groups/-/m/t/1289467
 and filemaker odbc jdbc guide.
 [link]https://www.filemaker.com/support/product/docs/12/fmp/fm12_odbc_jdbc_guide_en.pdf
-
+here is an example of accessing filemaker
+https://blog.wolfram.com/2013/07/15/random-and-optimal-mathematica-walks-on-imdbs-top-films/
 # Film List Library
 image:/Users/jimgrodzins/Documents/Personel- 2019/FilmSys/AppDevel/TitleAll-map.jpg
 ## data 
