@@ -16,6 +16,10 @@ and filemaker odbc jdbc guide.
 [link]https://www.filemaker.com/support/product/docs/12/fmp/fm12_odbc_jdbc_guide_en.pdf
 
 here is an example of accessing filemaker with IMDB:
+----
+Drawing from methods used in content-based image retrieval, I will first compute visual similarities between movie posters and display them in a graph. The graph will then be enriched with semantic non-visual information like genres, which should then yield some decent viewing recommendations.
+----
+
 https://blog.wolfram.com/2013/07/15/random-and-optimal-mathematica-walks-on-imdbs-top-films/
 
 # Film List Library
